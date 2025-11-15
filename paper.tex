@@ -92,11 +92,9 @@ No existing work provides a unified framework that: (1) adapts utility functions
 
 Figure~\ref{fig:architecture} shows the overall architecture. We extend PCC Vivace's baseline implementation with four modular extensions, each building upon the previous while maintaining backward compatibility.
 
-% Placeholder for architecture diagram
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: System Architecture Diagram]\\
-Baseline $\rightarrow$ Ext1 $\rightarrow$ Ext2 $\rightarrow$ Ext3 $\rightarrow$ Ext4}}
+\includegraphics[width=0.9\columnwidth]{figures/ext3_components.png}
 \caption{Hierarchical architecture showing extension layers}
 \label{fig:architecture}
 \end{figure}
@@ -133,11 +131,9 @@ Extension 1 implements a hierarchical multi-objective learning framework with th
 \item \textbf{Meta-Controller:} Selects appropriate utility based on classification
 \end{enumerate}
 
-% Placeholder for Extension 1 architecture
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: Extension 1 Architecture]\\
-Packets $\rightarrow$ Classifier $\rightarrow$ Meta-Controller $\rightarrow$ Utility Bank}}
+\includegraphics[width=0.9\columnwidth]{figures/EXT1_01_utility_score_comparison.png}
 \caption{Application-aware utility selection pipeline}
 \label{fig:ext1_arch}
 \end{figure}
@@ -240,14 +236,12 @@ Extension 2 distinguishes loss types and adapts the loss penalty coefficient acc
 \item \textbf{RTT Inflation Detection:} Identifies congestion via queueing delay
 \end{enumerate}
 
-% Placeholder for Extension 2 workflow
-\begin{figure}[t]
+\begin{figure*}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: Loss Classification Workflow]\\
-Loss Events + RTT Samples $\rightarrow$ Correlation $\rightarrow$ $\lambda$ Adjustment}}
+\includegraphics[width=\textwidth]{figures/ext2_workflow.png}
 \caption{Wireless loss differentiation pipeline}
 \label{fig:ext2_workflow}
-\end{figure}
+\end{figure*}
 
 \subsection{Loss Classification Algorithm}
 
@@ -345,11 +339,9 @@ Extension 3 enables implicit coordination without explicit signaling:
 \item \textbf{Fairness Controller:} Augments utility with fairness penalty
 \end{enumerate}
 
-% Placeholder for Extension 3 components
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: Fairness Control Components]\\
-4 parallel components feeding into rate control}}
+\includegraphics[width=0.9\columnwidth]{figures/ext3_components.png}
 \caption{Distributed fairness coordination framework}
 \label{fig:ext3_components}
 \end{figure}
@@ -461,11 +453,9 @@ Extension 4 treats multipath allocation as a multi-armed bandit problem:
 \item \textbf{Correlation Detector:} Identifies shared bottlenecks
 \end{enumerate}
 
-% Placeholder for Extension 4 multipath
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: Multipath Architecture]\\
-Multiple paths with utility-based allocation}}
+\includegraphics[width=0.7\columnwidth]{figures/ext4_arch.png}
 \caption{Multipath rate allocation framework}
 \label{fig:ext4_arch}
 \end{figure}
@@ -644,12 +634,9 @@ Real-Time Gaming & & & \\
 \item Throughput gains of 3-4\% through better rate optimization
 \end{itemize}
 
-% Placeholder for Extension 1 graphs
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: Extension 1 Results]\\
-Utility comparison bar chart\\
-Application-specific metrics}}
+\includegraphics[width=0.9\columnwidth]{figures/EXT1_02_application_specific_metrics.png}
 \caption{Extension 1: Utility improvements by traffic type}
 \label{fig:ext1_results}
 \end{figure}
@@ -658,12 +645,9 @@ Application-specific metrics}}
 
 Figure~\ref{fig:ext2_results} shows throughput vs. random loss rate.
 
-% Placeholder for Extension 2 graphs
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: Extension 2 Results]\\
-Throughput vs. loss rate curves\\
-Loss classification accuracy}}
+\includegraphics[width=0.9\columnwidth]{figures/EXT2_02_throughput_over_time.png}
 \caption{Extension 2: Wireless loss differentiation performance}
 \label{fig:ext2_results}
 \end{figure}
@@ -711,12 +695,9 @@ Extension 3 & \textbf{0.94} & \textbf{5.3} & \textbf{4.7} \\
 \item Cooperative exploration reduces probe collisions by 60\%
 \end{itemize}
 
-% Placeholder for Extension 3 graphs
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: Extension 3 Results]\\
-JFI over time\\
-Per-flow throughput convergence}}
+\includegraphics[width=0.9\columnwidth]{figures/EXT3_01_jfi_over_time.png}
 \caption{Extension 3: Distributed fairness convergence}
 \label{fig:ext3_results}
 \end{figure}
@@ -727,12 +708,9 @@ Per-flow throughput convergence}}
 
 Figure~\ref{fig:ext4_results} shows multipath performance.
 
-% Placeholder for Extension 4 graphs
 \begin{figure}[t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering [PLACEHOLDER: Extension 4 Results]\\
-Aggregate throughput comparison\\
-Per-path rate allocation}}
+\includegraphics[width=0.9\columnwidth]{figures/EXT4_03_per_path_throughput.png}
 \caption{Extension 4: Multipath rate allocation}
 \label{fig:ext4_results}
 \end{figure}
